@@ -4,11 +4,11 @@
 #show: verkodo.with(
   title: "verkodo",
   subtitle: [Truth code -- mathematics and law written formally, checked by machine],
-  version: "0.5",
+  version: "0.6",
   date: none,
   status: "Draft",
-  stand: "2026-11-07",
-  rev: "895df66",
+  stand: "2026-11-13",
+  rev: "fb50075",
 )
 
 == 1. Summary
@@ -117,7 +117,7 @@ verkodo takes ideas from several projects and differs from each in one point.
 
 == 6. Where it stands
 <6-where-it-stands>
-verkodo is at its beginning. Version 0.3.0 is on crates.io (`cargo install verkodo`, Rust 1.99 or later; Lean and
+verkodo is at its beginning. Version 0.4.0 is on crates.io (`cargo install verkodo`, Rust 1.99 or later; Lean and
 Typst are installed separately), in Rust, as nine crates -- from the syntax to an SDK for editors and IDEs:
 
 - `verkodo check` parses and resolves `.vk` files, checks types, paths, versions and translations;
