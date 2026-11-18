@@ -1,7 +1,7 @@
 ---
 title: verkodo
 subtitle: Truth code – mathematics and law written formally, checked by machine
-version: 0.6
+version: 0.7
 status: Draft
 ---
 
@@ -129,14 +129,17 @@ income tax scale of § 32a EStG with its roundings. On 2026-11-06 they held 61 d
 Law needs more than numbers and truth values: verkodo has enumerations, units, records and lists with sums over
 them, tables by ranges or by cases, functions on dates for deadlines, and norms that use other norms – all exported
 to Lean. The knowledge itself, written to be right rather than to show the language, grows in its own repository,
-*sciaro* (Esperanto for a body of knowledge). On 2026-11-07 it held § 19 UStG in its current version, paragraphs 1
+*sciaro* (Esperanto for a body of knowledge). On 2026-11-18 it held § 19 UStG in its current version, paragraphs 1
 to 6 with the deadlines of paragraphs 3 and 5; deadlines that end on a weekend or public holiday (§ 193 BGB, § 108
 AO) with the public holidays of Brandenburg computed from its own act, Easter included; the wage tax of 2026 after the
-programme flow chart of the Federal Ministry of Finance (annual computation on current wages, all six tax classes;
-other pay periods, pensions, the solidarity surcharge and church tax are OPEN), which gives all 516 values of the
-official test tables; and the first lecture of an analysis course, sequences and limits, every theorem proved with
-Mathlib. Every rule is tied to its sentence of the official text or to its routine of the flow chart; Lean checked all
-195 parts.
+three programme flow charts of the Federal Ministry of Finance – the machine computation in full (every pay period,
+pensions and the relief for old age, allowances on the wage tax card, the factor method, other emoluments, the
+solidarity surcharge and the base of church tax), the wage tax tables, and the limit on pensions under the double
+taxation treaties with Türkiye, Norway and Spain; and the first lecture of an analysis course, sequences and limits,
+every theorem proved with Mathlib. The wage tax agrees with all 1,290 values of the official test tables, with nine
+cases of the Ministry's online calculator and with 600 cases computed by running the Ministry's machine-readable
+version of the flow chart; three readings of the flow charts that no source settles are marked OPEN. Every rule is
+tied to its sentence of the official text or to its routine of the flow chart; Lean checked all 364 parts.
 
 ## 7. Licences and governance
 
