@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "ea80192",
+  rev: "3637101",
 )
 
 #emph[This paper says why verkodo exists and what it wants to become. What it can do today is in the
@@ -116,6 +116,11 @@ Five thoughts carry it:
   where a person has to judge, it says so openly instead of pretending to calculate.
 - #strong[What is open is said to be open.] A proof that is missing, a reading that is disputed, a source nobody has checked: it
   is marked, in the source and on every page made from it. A gap one can see is worth more than a certainty one has to believe.
+
+Two things grow from this, and they are kept apart. verkodo is the language and the tools that read, check and publish
+it. What is written in it, the mathematics and the law themselves, is gathered in
+#link("https://github.com/verkodo/sciaro")[sciaro];, Esperanto for a body of knowledge. Whoever knows a field can contribute
+there without working on the program, and whoever wants to can build a collection of their own.
 
 One thing the machine cannot do. It checks whether a proof is right and whether a rule has the properties somebody claims for it.
 It does not check whether the rule was understood rightly in the first place. #strong[Whether the formal version says what the
