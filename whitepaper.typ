@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "6075a15",
+  rev: "1820b83",
 )
 
 #emph[This paper says why verkodo exists and what it wants to become. What it can do today is in the
@@ -64,32 +64,34 @@ theorems and 147,000 definitions \[5\].
 in 1986 a group with Robert Kowalski wrote the British Nationality Act as a logic program \[1\]. In large organisations the
 approach never took hold. Translating law is hard, and lawyers and programmers lived in two worlds \[1\].
 
-#strong[Why now?] Because three things have changed. There is enough formal mathematics to build on. Machines have begun to write
-mathematics themselves: in 2024 two systems by Google DeepMind together reached the level of a silver medal at the International Mathematical
-Olympiad, and one of them wrote its proofs in Lean, where they can be checked \[6\]. When texts can be produced without effort, it matters less who
-wrote a sentence and more whether it holds. And governments are asking for rules that machines can read. The OECD describes
-#emph[Rules as Code];, a version of rules for machines beside the text for people \[7\]; in Germany a \"Digitalcheck\" asks of every
-federal regulation whether it can be carried out digitally \[8\].
+#strong[Why now?] Because three things have changed. There is enough formal mathematics to build on. Machines have begun to
+write mathematics themselves. In 2024 two systems by Google DeepMind together reached the level of a silver medal at
+the International Mathematical Olympiad, and one of them wrote its proofs in Lean, where they can be checked \[6\]. A
+year later the next one reached gold in plain prose, and people had to grade it \[7\]. The better machines write, the
+more checking there is to do, and people cannot keep up with that by reading. When texts can be produced without
+effort, it matters less who wrote a sentence and more whether it holds. And governments are asking for rules that
+machines can read. The OECD describes #emph[Rules as Code];, a version of rules for machines beside the text for people \[8\];
+in Germany a \"Digitalcheck\" asks of every federal regulation whether it can be carried out digitally \[9\].
 
 == 3. What there is today
 <3-what-there-is-today>
 #strong[Lean and Mathlib] are the foundation without which this paper would not have been written. Lean checks every step of a
-proof with a small core that one has to trust \[9\]. But it is a language for those who have learned it. A student in the first
+proof with a small core that one has to trust \[10\]. But it is a language for those who have learned it. A student in the first
 semester who opens Mathlib finds convergence in its most general form. That is right for a library and hard on a beginner.
 
 #strong[Between text and proof] there are good bridges. #emph[Lean Blueprint] sets the plan of a formalisation as an ordinary
-mathematical text and shows for every theorem whether Lean has already checked it \[10\]. #emph[Verso];, by the makers of Lean, sets
-books and websites in which Lean code explains itself when the pointer rests on it \[11\]. In both, people write the prose
+mathematical text and shows for every theorem whether Lean has already checked it \[11\]. #emph[Verso];, by the makers of Lean, sets
+books and websites in which Lean code explains itself when the pointer rests on it \[12\]. In both, people write the prose
 beside the formal code. If the two drift apart, it is again a person who has to notice.
 
 #emph[#strong[MMT];] has shown how knowledge can be ordered without settling on one logic: as a net of small theories that can be translated
-into one another, made for large collections \[12\]. verkodo owes it the thought that two definitions are not rivals but two places with
+into one another, made for large collections \[13\]. verkodo owes it the thought that two definitions are not rivals but two places with
 a road between them.
 
 #strong[In law,] #emph[Catala] has come furthest in bringing the two worlds together. Lawyer and programmer sit over the same document,
 the statute on one side and its code on the other, article by article; its core steps of translation are proved
-correct \[1, 13\]. #emph[OpenFisca] is used by administrations and parliaments to calculate taxes and benefits and to
-see beforehand what a reform would do \[14\]. Both answer the question \"what results from this rule?\". Neither sets out to put the law
+correct \[1, 14\]. #emph[OpenFisca] is used by administrations and parliaments to calculate taxes and benefits and to
+see beforehand what a reform would do \[15\]. Both answer the question \"what results from this rule?\". Neither sets out to put the law
 and the mathematics it calculates with into one body of knowledge, or to generate the explanation for the reader from
 the rule itself.
 
@@ -180,7 +182,7 @@ kodo   code
 
 #emph[verkodo] joins two Esperanto words: #emph[vero];, truth, and #emph[kodo];, code -- a system of signs, and the text of a program. Put
 together they make a truth code: knowledge written down so that a machine can check that it holds. Both words are in the
-Reta Vortaro, one of the standard dictionaries \[15\]; the compound is new. Said ver-KO-do, stressed on the second-to-last
+Reta Vortaro, one of the standard dictionaries \[16\]; the compound is new. Said ver-KO-do, stressed on the second-to-last
 syllable like every Esperanto word.
 
 == Sources
@@ -203,22 +205,26 @@ Philosophy, #emph[Gottfried Wilhelm Leibniz];. #link("https://plato.stanford.edu
 \[6\] Google DeepMind, #emph[AI achieves silver-medal standard solving International Mathematical Olympiad problems];, 25 July 2024.
 #link("https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/")
 
-\[7\] OECD Observatory of Public Sector Innovation, #emph[Cracking the Code: Rulemaking for humans and machines];, 2020.
+\[7\] Google DeepMind, #emph[Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the
+International Mathematical Olympiad];, 21 July 2025.
+#link("https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/")
+
+\[8\] OECD Observatory of Public Sector Innovation, #emph[Cracking the Code: Rulemaking for humans and machines];, 2020.
 #link("https://oecd-opsi.org/publications/cracking-the-code/")
 
-\[8\] Digitalcheck of the German federal government. #link("https://digitalcheck.gov.de/")
+\[9\] Digitalcheck of the German federal government. #link("https://digitalcheck.gov.de/")
 
-\[9\] Lean, #emph[About];. #link("https://lean-lang.org/about/")
+\[10\] Lean, #emph[About];. #link("https://lean-lang.org/about/")
 
-\[10\] P. Massot, #emph[leanblueprint];. #link("https://github.com/PatrickMassot/leanblueprint")
+\[11\] P. Massot, #emph[leanblueprint];. #link("https://github.com/PatrickMassot/leanblueprint")
 
-\[11\] #emph[Verso];, Lean\'s authoring tool. #link("https://github.com/leanprover/verso")
+\[12\] #emph[Verso];, Lean\'s authoring tool. #link("https://github.com/leanprover/verso")
 
-\[12\] F. Rabe, M. Kohlhase, #emph[A Scalable Module System];, 2011. #link("https://arxiv.org/abs/1105.0548")
+\[13\] F. Rabe, M. Kohlhase, #emph[A Scalable Module System];, 2011. #link("https://arxiv.org/abs/1105.0548")
 
-\[13\] #emph[Catala];, README. #link("https://github.com/CatalaLang/catala")
+\[14\] #emph[Catala];, README. #link("https://github.com/CatalaLang/catala")
 
-\[14\] #emph[OpenFisca];. #link("https://openfisca.org/en/")
+\[15\] #emph[OpenFisca];. #link("https://openfisca.org/en/")
 
-\[15\] Reta Vortaro, articles #emph[ver/o] and #emph[kod/o];. #link("https://www.reta-vortaro.de/revo/art/ver.html");,
+\[16\] Reta Vortaro, articles #emph[ver/o] and #emph[kod/o];. #link("https://www.reta-vortaro.de/revo/art/ver.html");,
 #link("https://www.reta-vortaro.de/revo/art/kod.html")
