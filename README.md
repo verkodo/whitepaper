@@ -4,7 +4,7 @@ The whitepaper of **verkodo** – truth code – mathematics and law written for
 
 | File | Content | Status |
 |---|---|---|
-| [whitepaper.md](whitepaper.md) | the whitepaper – the only source | v0.1, outline |
+| [whitepaper.md](whitepaper.md) | the whitepaper – the only source | v0.8, draft |
 | [whitepaper.pdf](whitepaper.pdf) | set with Typst from the Markdown | generated |
 
 ## Building
