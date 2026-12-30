@@ -189,10 +189,16 @@ open.
 For mathematics it is no different. A proof that nobody may look at is none. This holds for the proof as well as for the tool
 that says it is correct.
 
-verkodo is therefore free software, published by falkOSS under AGPL-3.0-or-later, so that improvements stay free even when
-someone offers it as a service. One edition, everything included, no telemetry: what somebody is reading up on, a disease, a
-divorce, a debt, is nobody else's concern. The knowledge written in it is to be free as well, under CC BY 4.0, so that
-textbooks, authorities and other programs can use it.
+It matters all the more now that machines write proofs. The strongest of them belong to a few companies. What they
+find can still belong to everyone, if it is written down in a form that anyone can check with free tools, and kept in
+a place that no single company owns.
+
+verkodo is therefore free software. It is published by [falkOSS](https://falkoss.org), which is being founded to work
+for the common good and measures itself against its [manifesto](https://github.com/falkoss/manifesto). It is under
+AGPL-3.0-or-later, so that improvements stay free even when someone offers it as a service. One edition, everything
+included, no telemetry: what somebody is reading up on, a disease, a divorce, a debt, is nobody else's concern. The
+knowledge written in it is to be free as well, under CC BY 4.0, so that textbooks, authorities and other programs can
+use it.
 
 ## 7. The name
 
@@ -266,3 +272,4 @@ November 2026; with the joint statement of the Lean FRO and the Mathlib Initiati
 - OPEN: the Act of 1986 and Allen's article of 1956 are cited after [1], not from the originals.
 - OPEN: the proof of the Riemann hypothesis (section 2) is recent and not yet published in a journal; read the sources
   again before every new version. That Mizar's articles are for specialists is our own judgement.
+- OPEN: that the strongest machines for writing proofs belong to a few companies (section 6) has no source yet.
