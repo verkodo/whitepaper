@@ -149,11 +149,16 @@ law says, only people can judge.** That is why each rule stands beside the sente
 
 ## 5. The vision
 
-A student does not understand the word *compact*. She rests her finger on it and sees the definition, in it the word *cover*,
-under that again its definition, down to the ground. She changes to another definition and sees the proof that it says the same. The
-book is the one her lecturer put together, a path of forty steps through a body of knowledge on which thousands are at work.
+A student does not understand the word *compact*. They rest a finger on it and see the definition, in it the word
+*cover*, under that again its definition, down to the ground. They change to another definition and see the proof that
+it says the same. The book is the one their lecturer put together, a path of forty steps through a body of knowledge
+on which thousands are at work.
 
 A lecturer changes a definition in the second week. Within a minute they know which of the later proofs no longer hold.
+
+A machine finds a proof too long for anyone to read. It does not end up as a certificate and a riddle. It opens like a
+map: the few great steps first, and under each of them the smaller ones, as deep as somebody wants to go. Whoever
+doubts one step can follow just that one, down to the ground.
 
 A woman opens a small business and wants to know whether she has to charge VAT. She does not get a sum out of a black box. She gets an answer with
 its reason: this limit, from this sentence of the law, in the version that applies since this day. And she sees the one
