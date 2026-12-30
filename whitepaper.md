@@ -24,14 +24,16 @@ are precise, or at least want to be: from certain conditions follows a certain r
 And yet we write them down the way we write a letter – in prose, for people who read attentively. That has two consequences,
 one in law and one in mathematics.
 
-**The law is written as text and run as a program that nobody can read.** Whether someone receives a family benefit, and how
-much, is hardly ever worked out by a person any more. A program does it. Somebody once translated the statute into that
-program. The translation is not part of the law, and those it concerns seldom get to see it. If it is wrong, they learn of
-it in their letterbox. That happens: when researchers wrote down the French family benefits in a programming language made
-for law and compared the result with the state's simulator, they found that the simulator overlooked a rule for families
-with one child in the overseas territories. They could find it only because the source code was open [1]. The same paper
-tells of the pay of the French military with its 174 different bonuses. Three attempts to renew the system failed, and it had to
-be scrapped; there were spouses of soldiers who received three cents [1].
+**The law is written as text and run as a program that nobody can read.** Whether someone receives a family benefit,
+and how much, is hardly ever worked out by a person any more. A program does it. Somebody once translated the statute
+into that program. The translation is not part of the law, and those it concerns seldom get to see it. If it is wrong,
+they learn of it in their letterbox. How easily such a mistake stays hidden, researchers saw with the French family
+benefits. They wrote the rules down in a programming language made for law and compared the results with the state's
+simulator: no difference. Only when they read the simulator's source code did they find that it overlooked a rule for
+families with one child in the overseas territories. It has since been corrected. They could find it only because the
+source code was open [1]. The same paper tells of the pay of the French military with its 174 different bonuses. Three
+attempts to renew the system failed, and it had to be scrapped. Spouses of soldiers received a paycheck of three
+cents, or learned years later that they owed the state enormous sums [1].
 
 **Mathematics is written twice and checked once, if at all.** A textbook is read by many and checked by nobody but its
 readers. A formal library is checked by a machine down to the last step and read by few. The two describe the same thing
