@@ -1,7 +1,7 @@
 ---
 title: verkodo
 subtitle: Truth code – mathematics and law written formally, checked by machine
-version: 0.8
+version: 0.9
 status: Draft
 ---
 
@@ -208,10 +208,15 @@ kodo   code
        → verkodo
 ```
 
-*verkodo* joins two Esperanto words: *vero*, truth, and *kodo*, code – a system of signs, and the text of a program. Put
-together they make a truth code: knowledge written down so that a machine can check that it holds. Both words are in the
-Reta Vortaro, one of the standard dictionaries [17]; the compound is new. Said ver-KO-do, stressed on the second-to-last
-syllable like every Esperanto word.
+*verkodo* joins two Esperanto words: *vero*, truth, and *kodo*, code – a system of signs, and the text of a program.
+Put together they make a truth code: knowledge written down so that a machine can check that it holds. The name does
+not promise that the machine knows the truth. It promises that anyone can see what a statement rests on. Both words
+are in the Reta Vortaro, one of the standard dictionaries [17]; the compound is new. Said ver-KO-do, stressed on the
+second-to-last syllable like every Esperanto word.
+
+The mark is made of two signs, ⊨ and ∎. The first is the double turnstile of logic and says: is true. That is the
+*vero*. The second is the tombstone that stands at the end of a proof. The two bars of the first cut into the second
+as notches: the truth is carried into the proof.
 
 ## Sources
 
